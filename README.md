@@ -1093,7 +1093,7 @@ _⚠️ These 93 apps have reached their tester limit. Try checking back later._
 | --- | --- | --- | --- |
 | Anvil – Offline AI Assistant | [https://testflight.apple.com/join/5JGCZpxt](https://testflight.apple.com/join/5JGCZpxt) | D | 2026-12-03 |
 | Herald TV Companion | [https://testflight.apple.com/join/DkeWfEmM](https://testflight.apple.com/join/DkeWfEmM) | D | 2026-12-23 |
-| NAS Filer | [https://testflight.apple.com/join/X5nAmQea](https://testflight.apple.com/join/X5nAmQea) | D | 2026-12-25 |
+| NAS Filer | [https://testflight.apple.com/join/ZeuS8TEk](https://testflight.apple.com/join/ZeuS8TEk) | D | 2026-12-25 |
 | Pebble Sphere | [https://testflight.apple.com/join/7fg4Bj4z](https://testflight.apple.com/join/7fg4Bj4z) | D | 2026-12-18 |
 | Sudoku Mori: Daily Puzzles | [https://testflight.apple.com/join/urXcQG8n](https://testflight.apple.com/join/urXcQG8n) | D | 2026-12-01 |
 | Unknown | [https://testflight.apple.com/join/rHjEHXGw](https://testflight.apple.com/join/rHjEHXGw) | D | 2026-12-03 |
@@ -1209,7 +1209,7 @@ _⚠️ These 5 apps have reached their tester limit. Try checking back later._
 | Name | TestFlight Link | Status | Last Updated |
 | --- | --- | --- | --- |
 | Herald TV Companion | [https://testflight.apple.com/join/DkeWfEmM](https://testflight.apple.com/join/DkeWfEmM) | D | 2026-12-23 |
-| NAS Filer | [https://testflight.apple.com/join/X5nAmQea](https://testflight.apple.com/join/X5nAmQea) | D | 2026-12-25 |
+| NAS Filer | [https://testflight.apple.com/join/ZeuS8TEk](https://testflight.apple.com/join/ZeuS8TEk) | D | 2026-12-25 |
 | Sudoku Mori: Daily Puzzles | [https://testflight.apple.com/join/urXcQG8n](https://testflight.apple.com/join/urXcQG8n) | D | 2026-12-01 |
 
 </details>
